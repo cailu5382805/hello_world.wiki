@@ -1,2 +1,2 @@
 Welcome to the hello_world wiki!
-![sdfasdfadfasdf](www.baidu.com)
+这是我的wiki
